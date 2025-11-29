@@ -1,7 +1,8 @@
-## Interface: 30404
+## Interface: 30800
 ## IconTexture: Interface\AddOns\BuffTimers\Media\icon
 ## Title: BuffTimers
 ## Author: mdhippie
+## Rewriter: Widget_An
 ## Notes: v2.0.3 -- Buff time options
 ## Version: v2.0.3
 ## DefaultState: enabled
